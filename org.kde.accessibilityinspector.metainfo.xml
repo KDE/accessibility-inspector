@@ -49,6 +49,7 @@
   <name xml:lang="tr">Erişilebilirlik Denetçisi</name>
   <name xml:lang="ug">قولايلىق تەكشۈرگۈچ</name>
   <name xml:lang="uk">Ревізор доступності</name>
+  <name xml:lang="uz">Maxsus imkoniyatlar inspektori</name>
   <name xml:lang="zh-CN">无障碍特性检测工具</name>
   <name xml:lang="zh-TW">無障礙檢查工具</name>
   <summary>Inspect your application accessibility tree</summary>
@@ -91,6 +92,7 @@
   <summary xml:lang="tr">Uygulamanızın erişilebilirlik ağacını denetleyin</summary>
   <summary xml:lang="ug">پىروگراممىنىڭ قولايلىق شېخىنى تەكشۈر</summary>
   <summary xml:lang="uk">Вивчення ієрархії доступності вашої програми</summary>
+  <summary xml:lang="uz">Ilovangizning maxsus imkoniyatlar daraxtini tekşiring</summary>
   <summary xml:lang="zh-CN">检测应用程序中的无障碍特性树</summary>
   <summary xml:lang="zh-TW">檢查您應用程式的無障礙樹狀圖</summary>
   <description>
@@ -132,6 +134,7 @@
     <p xml:lang="sv">Tillgänglighetsinspektören är som namnet anger en inspektör av ett programs tillgänglighetsträd. Den låter dig också kontrollera alla objekt som exponeras via At-SPI.</p>
     <p xml:lang="tr">Erişilebilirlik Denetçisi, adından da anlaşılabileceği üzere, uygulamalar için bir erişilebilirlik ağacı denetçisidir. At-SPI tarafından kullanıma açılan tüm ögeleri denetlemenize de izin verir.</p>
     <p xml:lang="uk">«Ревізор доступності», як можна зрозуміти з назви, ревізор для ієрархії доступності вашої програми. За її допомогою можна перевіряти усі запис, які відкриваються за допомогою At-SPI.</p>
+    <p xml:lang="uz">Maxsus imkoniyatlar inspektori nomi aytib turganidek, ilovangizning maxsus imkoniyatlar daraxti uçun inspektordir. U At-SPI orqali taqdim etilgan barça elementlarni ham tekşiriş imkonini beradi.</p>
     <p xml:lang="zh-CN">无障碍特性检测工具，顾名思义，就是用于检测应用程序的无障碍特性树。您可以使用它检查通过 At-SPI 暴露的所有项目。</p>
     <p xml:lang="zh-TW">無障礙檢查工具讓您檢查您的應用程式的無障礙樹狀圖。它也讓您檢查所有透過 At-SPI 公開的項目。</p>
   </description>
@@ -193,6 +196,7 @@
       <caption xml:lang="sv">Egenskaperna för en nod i tillgänglighetsträdet.</caption>
       <caption xml:lang="tr">Erişilebilirlik ağacının bir düğümünün özellikleri.</caption>
       <caption xml:lang="uk">Властивості вузла ієрархії доступності.</caption>
+      <caption xml:lang="uz">Maxsus imkoniyatlar daraxti tugunining xususiyatlari.</caption>
       <caption xml:lang="zh-CN">无障碍特性树中的一个节点的属性。</caption>
       <caption xml:lang="zh-TW">無障礙樹狀圖中一個節點的屬性。</caption>
     </screenshot>
@@ -239,6 +243,7 @@
       <caption xml:lang="tr">Tüm son gerçekleşen olayların bir listesi.</caption>
       <caption xml:lang="ug">يېقىنقى بارلىق ھادىسىنىڭ تىزىملىكىنى كۆرسىتىدۇ.</caption>
       <caption xml:lang="uk">Список усіх нещодавніх подій.</caption>
+      <caption xml:lang="uz">Barça sönggi hodisalar röyxati.</caption>
       <caption xml:lang="zh-CN">所有最近事件的清单。</caption>
       <caption xml:lang="zh-TW">所有最近事件的列表。</caption>
     </screenshot>
@@ -313,6 +318,7 @@
         <p xml:lang="tr">Qt6 güncellemesi</p>
         <p xml:lang="ug">Qt6 غا يېڭىلا</p>
         <p xml:lang="uk">Оновлено до Qt6</p>
+        <p xml:lang="uz">Qt6 ga yangilaş</p>
         <p xml:lang="zh-CN">更新到 Qt6</p>
         <p xml:lang="zh-TW">更新到 Qt6</p>
       </description>
@@ -351,6 +357,7 @@
         <p xml:lang="sv">Ursprunglig version som fristående komponent.</p>
         <p xml:lang="tr">Tek bir bileşen olarak ilk sürüm</p>
         <p xml:lang="uk">Початкова версія окремого компонента.</p>
+        <p xml:lang="uz">Mustaqil komponent sifatida dastlabki versiya.</p>
         <p xml:lang="zh-CN">初始版本作为一个独立组件。</p>
         <p xml:lang="zh-TW">作為獨立元件的初始版本。</p>
       </description>
