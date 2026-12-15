@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the accessibility-inspector package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: accessibility-inspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-01-25 09:33+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -38,7 +39,7 @@ msgstr "&Rediģēt"
 #: accessibilityinspectorui.rc:15
 #, kde-format
 msgid "View"
-msgstr "Skatīt"
+msgstr "Skats"
 
 #. i18n: ectx: Menu (settings)
 #: accessibilityinspectorui.rc:20
@@ -134,7 +135,7 @@ msgstr "Notīrīt"
 #, kde-format
 msgctxt "@label"
 msgid "Strategy:"
-msgstr "Stratēģija"
+msgstr "Stratēģija:"
 
 #: clientcachedialog.cpp:55
 #, kde-format
@@ -199,7 +200,7 @@ msgstr "Darbība"
 #: eventview.cpp:194
 #, kde-format
 msgid "Displays all received events"
-msgstr "Parāda visas saņemtās darbības"
+msgstr "Parāda visus saņemtos notikumus"
 
 #: eventview.cpp:264
 #, kde-format
@@ -345,7 +346,7 @@ msgstr "Noņemts bērnobjekts %1"
 #: mainwidget.cpp:170
 #, kde-format
 msgid "Visible Data Changed"
-msgstr "Redzamas datu izmaiņas"
+msgstr "Mainīti redzamie dati"
 
 #: mainwidget.cpp:176
 #, kde-format
@@ -375,7 +376,7 @@ msgstr "Izveidot"
 #: mainwidget.cpp:220
 #, kde-format
 msgid "Destroy"
-msgstr "Noņemt"
+msgstr "Iznīcināt"
 
 #: mainwidget.cpp:321
 #, kde-format
@@ -470,12 +471,12 @@ msgstr "Noklusējums"
 #: model/accessiblepropertiesmodel.cpp:99
 #, kde-format
 msgid "State"
-msgstr "Statuss"
+msgstr "Stāvoklis"
 
 #: model/accessiblepropertiesmodel.cpp:100
 #, kde-format
 msgid "AccessibleId"
-msgstr "Pieejams ID"
+msgstr "Pieejamības ID"
 
 #: model/accessiblepropertiesmodel.cpp:101
 #, kde-format
@@ -490,12 +491,12 @@ msgstr "Vecākobjekts"
 #: model/accessiblepropertiesmodel.cpp:106
 #, kde-format
 msgid "Children"
-msgstr "Bērnobjekts"
+msgstr "Bērnobjekti"
 
 #: model/accessiblepropertiesmodel.cpp:110
 #, kde-format
 msgid "Broken child"
-msgstr "Salauzts bērnobjekts"
+msgstr "Bojāts bērnobjekts"
 
 #: model/accessiblepropertiesmodel.cpp:118
 #, kde-format
@@ -505,7 +506,7 @@ msgstr "Komponente"
 #: model/accessiblepropertiesmodel.cpp:120
 #, kde-format
 msgid "BoundingRect"
-msgstr "Ierobežojošais četrstūris"
+msgstr "Ierobežojošais taisnstūris"
 
 #: model/accessiblepropertiesmodel.cpp:121
 #, kde-format
@@ -515,7 +516,7 @@ msgstr "Slānis"
 #: model/accessiblepropertiesmodel.cpp:122
 #, kde-format
 msgid "MDIZOrder"
-msgstr "MDIZ kārtība"
+msgstr "MDI Z secība"
 
 #: model/accessiblepropertiesmodel.cpp:123
 #, kde-format
@@ -586,7 +587,7 @@ msgstr "Attēls"
 #: model/accessiblepropertiesmodel.cpp:199
 #, kde-format
 msgid "Rect"
-msgstr "Četrstūris"
+msgstr "Taisnstūris"
 
 #: model/accessiblepropertiesmodel.cpp:202
 #, kde-format
@@ -618,7 +619,7 @@ msgstr "Rakstzīmju skaits"
 #: model/accessiblepropertiesmodel.cpp:247
 #, kde-format
 msgid "Character Rect"
-msgstr "Rakstzīmes četrstūris"
+msgstr "Rakstzīmes taisnstūris"
 
 #: model/accessiblepropertiesmodel.cpp:257
 #, kde-format
