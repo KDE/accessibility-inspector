@@ -73,7 +73,7 @@
   <summary xml:lang="it">Ispeziona l'albero di accessibilità della tua applicazione</summary>
   <summary xml:lang="ka">შეამოწმეთ თქვენი აპლიკაციის წვდომადობის ხე</summary>
   <summary xml:lang="ko">앱의 접근성 트리 검사</summary>
-  <summary xml:lang="lv">Pārbaudiet savas programmas pieejamības koku</summary>
+  <summary xml:lang="lv">Pārbaudiet savas lietotnes pieejamības koku</summary>
   <summary xml:lang="nl">Inspecteer de boomstructuur voor toegankelijkheid van uw toepassing</summary>
   <summary xml:lang="pl">Zbadaj drzewo dostępności swojej aplikacji</summary>
   <summary xml:lang="pt-BR">Inspecione a árvore de acessibilidade do aplicativo</summary>
@@ -117,7 +117,7 @@
     <p xml:lang="it">Ispettore dell'accessibilità è, come il nome che suggerisce, un ispettore per l'albero di accessibilità della tua applicazione. Ti consente di controllare anche tutti gli elementi esposti tramite At-SPI.</p>
     <p xml:lang="ka">წვდომადობის ინსპექტორი, როგორც ამას სახელით მიხვდებოდით, ინსპექტორია თქვენი აპლიკაციის წვდომადობის ხისთვის. ის საშუალებას გაძლევთ, შეამოწმოთ ყველა ელემენტი, რომელსაც At-SPI გამოაჩენს.</p>
     <p xml:lang="ko">접근성 검사기는 앱의 접근성 트리를 검사하는 도구입니다. AT-SPI로 내보내진 항목을 검사할 수도 있습니다.</p>
-    <p xml:lang="lv">Pieejamības inspektors, kā uz to norāda nosaukums, pārbauda programmas pieejamības koku. Tas ļauj pārbaudīt arī visus vienumus, kas ir pieejami caur AT-SPI.</p>
+    <p xml:lang="lv">Pieejamības inspektors, kā uz to norāda nosaukums, pārbauda lietotnes pieejamības koku. Tas ļauj pārbaudīt arī visus vienumus, kas ir pieejami caur AT-SPI.</p>
     <p xml:lang="nl">Toegankelijkheidsinspecteur is zoals de naam suggereert een inspecteur voor de boomstructuur van toegankelijkheid van uw toepassing. Het laat u ook alle items controleren die zijn blootgesteld via At-SPI.</p>
     <p xml:lang="pl">Inspektor dostępności, jak sama nazwa mówi, jest inspektorem drzewa dostępności twojej aplikacji. Umożliwia także sprawdzenie wszystkich rzeczy wystawionych przez nią do At-SPI.</p>
     <p xml:lang="pt-BR">O inspetor de acessibilidade é, como o nome sugere, um inspetor para a árvore de acessibilidade do seu aplicativo. Ele também permite verificar todos os itens expostos via At-SPI.</p>
