@@ -330,7 +330,7 @@ msgstr "rost"
 #: mainwidget.cpp:147 mainwidget.cpp:149
 #, kde-format
 msgid "false"
-msgstr "notöğri (false)"
+msgstr "yolğon"
 
 #: mainwidget.cpp:158
 #, kde-format
@@ -500,7 +500,7 @@ msgstr "Buzilgan qaram element"
 #: model/accessiblepropertiesmodel.cpp:118
 #, kde-format
 msgid "Component"
-msgstr "Tarkibiy qismlar"
+msgstr "Tarkibiy qism"
 
 #: model/accessiblepropertiesmodel.cpp:120
 #, kde-format
